@@ -4,8 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="div">helo world!</div>
+<body class="container">
+    <div>
+        <h1 class="logo">TJIKIMA</h1>
+        <div class="logo2">FUNCTION HOUSE & EATERY</div>
+       
+        <form class="login-form">
+            <h1>Selamat Datang</h1>
+            <p>Silakan login untuk melanjutkan</p>
+            
+            <label for="username">username</label>
+            <input type="text" id="username" class="username" placeholder="Masukkan Username">
+
+            <label for="password">password</label>
+            <input type="password" id="password" class="password" placeholder="Masukkan Password">
+
+            <div class="actions">
+                <label class="remember"><input type="checkbox" id="remember" name="remember"><b>Ingat saya</label>
+                <a href="#" class="forgot">Lupa password?</a>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
 </body>
 </html>
